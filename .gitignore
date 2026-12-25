@@ -1,0 +1,35 @@
+/data/
+# Database
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+
+test_dir/
+data_pdfs/
+# Downloaded ML models
+models/
+model/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# Qdrant vector storage
+qdrant_storage/
+storage/
+data_pdfs/qdrant/
+*.lock
+
+# Logs
+logs/
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
