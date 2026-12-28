@@ -1,0 +1,7 @@
+
+torch
+transformers
+qdrant-client
+pymupdf
+numpy
+tqdm

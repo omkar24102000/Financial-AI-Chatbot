@@ -20,16 +20,39 @@ qdrant_storage/
 storage/
 data_pdfs/qdrant/
 *.lock
+#
+## Logs
+#logs/
+#*.log
+#
+## IDE
+#.idea/
+#.vscode/
+#
+## Environment and secrets
+#.env
+#.env.*
+#!.env.example
 
-# Logs
-logs/
-*.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Qdrant storage
+qdrant_storage/
 
 # IDE
 .idea/
 .vscode/
 
-# Environment and secrets
-.env
-.env.*
-!.env.example
+# Logs
+*.log
