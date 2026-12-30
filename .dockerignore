@@ -1,0 +1,16 @@
+.git
+.venv
+venv
+__pycache__
+*.py[cod]
+.pytest_cache
+.mypy_cache
+.ruff_cache
+.env
+data/
+*.db
+*.sqlite
+*.sqlite3
+token.json
+credentials.json
+src/**/__pycache__/

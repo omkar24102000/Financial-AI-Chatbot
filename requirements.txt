@@ -1,7 +1,31 @@
+# Web application
+streamlit
+fastapi
+uvicorn[standard]
+requests
+python-dotenv
+pydantic[email]
+python-jose[cryptography]
+aiosqlite
+bcrypt
 
+# RAG / embeddings
 torch
 transformers
 qdrant-client
-pymupdf
-numpy
-tqdm
+PyMuPDF
+
+# LLM integrations
+ollama
+langchain-core
+langchain-ollama
+langchain-google-genai
+
+# MCP and Google integrations
+mcp
+google-auth
+google-auth-oauthlib
+google-api-python-client
+
+sentencepiece
+protobuf
